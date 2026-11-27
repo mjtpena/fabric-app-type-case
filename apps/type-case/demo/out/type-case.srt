@@ -1,0 +1,55 @@
+1
+00:00:03,210 --> 00:00:08,651
+Every year-end, platform teams reconstruct Fabric estate growth from portal
+
+2
+00:00:08,651 --> 00:00:13,440
+screenshots. Type Case turns that into a live letterpress almanac.
+
+3
+00:00:14,450 --> 00:00:20,849
+Each compartment in the California job case holds one Fabric item kind, with dark ink
+
+4
+00:00:20,849 --> 00:00:28,000
+blocks for active items, oxidised lead for dormant ones, and stamped blanks for retired assets.
+
+5
+00:00:28,802 --> 00:00:31,830
+Switch to the Activity lens to isolate dormant
+
+6
+00:00:31,830 --> 00:00:34,792
+items older than ninety days with zero users.
+
+7
+00:00:35,897 --> 00:00:42,082
+The Today panel ranks what needs attention: fastest-growing workspace, dormant blocks
+
+8
+00:00:42,082 --> 00:00:46,157
+ready to retire, orphaned assets, and the peak CU month.
+
+9
+00:00:46,967 --> 00:00:49,731
+Toggle View As to switch between the platform
+
+10
+00:00:49,731 --> 00:00:52,557
+lead perspective and an individual item owner.
+
+11
+00:00:53,369 --> 00:00:56,878
+Switch to the Register view for the accessible, filterable
+
+12
+00:00:56,878 --> 00:01:00,509
+inventory showing the exact same retired and dormant states.
+
+13
+00:01:01,311 --> 00:01:06,784
+In Almanac Press, Type Case computes first-half survival, longest unthrottled
+
+14
+00:01:06,784 --> 00:01:11,901
+run, ownership concentration, and the twelve-month seasonal CU forecast.
